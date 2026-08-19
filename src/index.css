@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 231 30% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 231 30% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 231 30% 12%;
+    --primary: 219 77% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 222 33% 96%;
+    --secondary-foreground: 231 30% 12%;
+    --muted: 222 33% 96%;
+    --muted-foreground: 221 26% 60%;
+    --accent: 222 33% 96%;
+    --accent-foreground: 231 30% 12%;
+    --destructive: 3 100% 59%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 223 100% 95%;
+    --input: 223 100% 95%;
+    --ring: 219 77% 55%;
+    --radius: 1rem;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 221 26% 60%;
+    --sidebar-primary: 219 77% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 33% 96%;
+    --sidebar-accent-foreground: 219 77% 55%;
+    --sidebar-border: 223 100% 95%;
+    --sidebar-ring: 219 77% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+@layer utilities {
+  .card-surface {
+    @apply rounded-2xl border border-[#E6EDFF] bg-white shadow-[0_6px_24px_-8px_rgba(52,122,226,0.08)];
+  }
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#347AE2]/40 focus-visible:ring-offset-2;
+  }
+}
